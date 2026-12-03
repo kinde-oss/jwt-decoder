@@ -1,12 +1,72 @@
 # Changelog
 
-## 0.2.6...0.2.7
+## 0.2.8
+
+[compare changes](https://github.com/kinde-oss/jwt-decoder/compare/0.2.7...0.2.8)
+
+### Chore
+
+- **deps:** Update vitest monorepo to v5.1.2 ([0f8684c](https://github.com/kinde-oss/jwt-decoder/commit/0f8684c))
+- **deps:** Update vite to v8.3.8 ([78a7ea9](https://github.com/kinde-oss/jwt-decoder/commit/78a7ea9))
+- **deps:** Update eslint to v10.15.0 ([466251c](https://github.com/kinde-oss/jwt-decoder/commit/466251c))
+- **deps:** Update typescript-eslint to v8.74.0 ([229aa65](https://github.com/kinde-oss/jwt-decoder/commit/229aa65))
+- **deps:** Update eslint-plugin-jsdoc to v65.5.5 ([2868aa1](https://github.com/kinde-oss/jwt-decoder/commit/2868aa1))
+- **deps:** Update globals to v17.14.0 ([5fd10e8](https://github.com/kinde-oss/jwt-decoder/commit/5fd10e8))
+- **deps:** Update prettier to v3.10.1 ([09d2f32](https://github.com/kinde-oss/jwt-decoder/commit/09d2f32))
+- **deps:** Update @types/node to v26 ([237020c](https://github.com/kinde-oss/jwt-decoder/commit/237020c))
+- **deps:** Update pnpm to v12.21.0 ([110dc7c](https://github.com/kinde-oss/jwt-decoder/commit/110dc7c))
+
+### Contributors
+
+- Koosha Owji <koosha.owji@gmail.com>
+- Renovate Bot
+
+## 0.2.7
 
 [compare changes](https://github.com/kinde-oss/jwt-decoder/compare/0.2.6...0.2.7)
 
-## 0.2.5...0.2.6
+### Chore
+
+- **deps:** Update vitest monorepo to v5.0.5 ([67973f1](https://github.com/kinde-oss/jwt-decoder/commit/67973f1))
+- **deps:** Update vite to v8.3.4 ([c258a0d](https://github.com/kinde-oss/jwt-decoder/commit/c258a0d))
+- **deps:** Update eslint to v10.13.0 ([39ff0bd](https://github.com/kinde-oss/jwt-decoder/commit/39ff0bd))
+- **deps:** Update typescript-eslint to v8.72.0 ([addbd32](https://github.com/kinde-oss/jwt-decoder/commit/addbd32))
+- **deps:** Update eslint-plugin-jsdoc to v65 ([61a9596](https://github.com/kinde-oss/jwt-decoder/commit/61a9596))
+- **deps:** Update globals to v17.13.0 ([28a626c](https://github.com/kinde-oss/jwt-decoder/commit/28a626c))
+- **deps:** Update prettier to v3.9.10 ([cf1bfc5](https://github.com/kinde-oss/jwt-decoder/commit/cf1bfc5))
+- **deps:** Update @types/node to v24.19.2 ([7a3a310](https://github.com/kinde-oss/jwt-decoder/commit/7a3a310))
+- **deps:** Update pnpm to v12.14.0 ([058e4e3](https://github.com/kinde-oss/jwt-decoder/commit/058e4e3))
+
+### Contributors
+
+- Koosha Owji <koosha.owji@gmail.com>
+- Renovate Bot
+
+## 0.2.6
 
 [compare changes](https://github.com/kinde-oss/jwt-decoder/compare/0.2.5...0.2.6)
+
+### Fixes
+
+- **security:** Update vitest to v4.1.11 ([450d673](https://github.com/kinde-oss/jwt-decoder/commit/450d673))
+
+### Chore
+
+- **deps:** Update @vitest/coverage-v8 to v4.1.11 ([e5d3682](https://github.com/kinde-oss/jwt-decoder/commit/e5d3682))
+- **deps:** Update vite to v8.3.0 ([2cf1e3b](https://github.com/kinde-oss/jwt-decoder/commit/2cf1e3b))
+- **deps:** Update eslint to v10.10.0 ([0e6d97c](https://github.com/kinde-oss/jwt-decoder/commit/0e6d97c))
+- **deps:** Update typescript-eslint to v8.70.0 ([a6f3c76](https://github.com/kinde-oss/jwt-decoder/commit/a6f3c76))
+- **deps:** Update eslint-plugin-jsdoc to v64.5.2 ([4d48092](https://github.com/kinde-oss/jwt-decoder/commit/4d48092))
+- **deps:** Update globals to v17.12.0 ([e52da31](https://github.com/kinde-oss/jwt-decoder/commit/e52da31))
+- **deps:** Update prettier to v3.9.7 ([64df0f4](https://github.com/kinde-oss/jwt-decoder/commit/64df0f4))
+- **deps:** Update @types/node to v24.13.5 ([325b0a6](https://github.com/kinde-oss/jwt-decoder/commit/325b0a6))
+- **deps:** Update pnpm to v12 ([db95fd9](https://github.com/kinde-oss/jwt-decoder/commit/db95fd9))
+- **deps:** Update codecov/codecov-action to v7.1.1 ([8755b2f](https://github.com/kinde-oss/jwt-decoder/commit/8755b2f))
+
+### Contributors
+
+- Koosha Owji <koosha.owji@gmail.com>
+- Renovate Bot
 
 ## 0.2.5
 
